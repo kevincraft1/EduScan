@@ -1,0 +1,2 @@
+# EduScan
+School Presence System
